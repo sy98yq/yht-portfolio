@@ -1,0 +1,56 @@
+.brand-icon {
+  position: relative;
+  display: flex;
+  width: 58px;
+  height: 58px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+  border: 1px solid rgb(36 36 33 / 12%);
+  border-radius: 18px;
+  background:
+    linear-gradient(145deg, rgb(255 255 255 / 82%), rgb(255 255 255 / 42%)),
+    radial-gradient(circle at 28% 18%, rgb(255 255 255 / 90%), transparent 56%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 80%),
+    0 14px 36px rgb(36 36 33 / 9%);
+  color: #242421;
+  overflow: visible;
+}
+
+.brand-icon svg {
+  width: 29px;
+  height: 29px;
+}
+
+.brand-icon-openai {
+  color: #242421;
+}
+
+.brand-icon-codex {
+  color: #d97757;
+}
+
+.brand-icon-gemini {
+  color: #3159d4;
+}
+
+.brand-icon-obsidian {
+  color: #6f52d9;
+}
+
+.brand-icon-hermes {
+  color: #c24d2c;
+}
+
+.brand-icon-libtv {
+  color: #df6842;
+}
+
+.brand-icon-vscode {
+  color: #0078d4;
+}
+
+.brand-icon-github {
+  color: #181717;
+}
